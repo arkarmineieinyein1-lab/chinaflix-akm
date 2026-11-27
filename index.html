@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChinaFlix - Drama Streaming</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101116;color:white;font-family:Arial,sans-serif}
+header{padding:22px 18px;background:#191a22;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;font-weight:bold;color:#eab64b}
+.tag{font-size:11px;color:#aaa}
+main{padding:20px 16px}
+h2{font-size:21px}
+.hero{background:linear-gradient(120deg,#402c55,#171b29);padding:28px 20px;border-radius:15px;margin:15px 0}
+.hero h2{font-size:27px}
+.hero p{color:#ddd;font-size:14px}
+button{background:#eab64b;border:0;padding:11px 20px;border-radius:7px;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:#1d1e27;border-radius:10px;overflow:hidden}
+.poster{height:175px;background:linear-gradient(145deg,#684a76,#252b40);display:flex;align-items:center;justify-content:center;font-size:42px}
+.info{padding:10px}
+.info h3{font-size:14px;margin:3px 0 8px}
+.info p{font-size:11px;color:#aaa}
+footer{text-align:center;color:#777;padding:30px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CHINAFLIX</div>
+<div class="tag">PREMIUM DRAMA</div>
+</header>
+<main>
+<div class="hero">
+<h2>Welcome to ChinaFlix</h2>
+<p>Discover your favorite Asian dramas in one place.</p>
+<button onclick="document.getElementById('dramas').scrollIntoView()">Explore Dramas</button>
+</div>
+<h2 id="dramas">🔥 Popular Dramas</h2>
+<div class="grid">
+<div class="card">
+<div class="poster">🎬</div>
+<div class="info">
+<h3>Drama Collection 01</h3>
+<p>Romance · Fantasy</p>
+</div>
+</div>
+<div class="card">
+<div class="poster">🌸</div>
+<div class="info">
+<h3>Drama Collection 02</h3>
+<p>Romance · Modern</p>
+</div>
+</div>
+<div class="card">
+<div class="poster">⚔️</div>
+<div class="info">
+<h3>Drama Collection 03</h3>
+<p>Action · Fantasy</p>
+</div>
+</div>
+<div class="card">
+<div class="poster">👑</div>
+<div class="info">
+<h3>Drama Collection 04</h3>
+<p>Historical · Romance</p>
+</div>
+</div>
+</div>
+</main>
+<footer>© 2026 ChinaFlix. All rights reserved.</footer>
+</body>
+</html>
